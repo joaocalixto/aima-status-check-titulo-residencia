@@ -98,7 +98,7 @@ def check_aima_status():
     
     try:
         # Initialize SeleniumBase with visible browser (headless=False)
-        with SB(uc=True, headless=False) as sb:
+        with SB(uc=True, headless=True) as sb:
             logger.info("Navigating to portal: %s", portal_url)
             sb.open(portal_url)
             
